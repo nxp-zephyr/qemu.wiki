@@ -4,6 +4,10 @@ This repo hosts the code demo in the ZDS2023 video can be found here
 
 https://www.youtube.com/watch?v=AZAuwy_0IOk&list=PLbzoR-pLrL6qmJK02QP35go9hj1jawqxy&index=167
 
+zephyr code and demo scripts can be found in this repo
+
+https://github.com/hakehuang/zds-2023-demo
+
 * build for *arm core qemu
 
 `./configure --target-list=arm-softmmu,arm-linux-user`

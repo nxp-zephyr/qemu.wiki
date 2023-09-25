@@ -33,16 +33,17 @@ https://www.youtube.com/watch?v=AZAuwy_0IOk&list=PLbzoR-pLrL6qmJK02QP35go9hj1jaw
 
 `--trace "memory_region_ops_*"`
 
+* build and run xtensa sample
 
-./configure  --target-list=xtensa-softmmu,xtensaeb-softmmu
-make
+`./configure  --target-list=xtensa-softmmu,xtensaeb-softmmu`
+`make`
 
 
-python3 scripts/dbus_mu_service.py &
+`python3 scripts/dbus_mu_service.py &`
 
-For qemu:
-cgdb  -d gdb-multiarch -x ~/.cgdb/gdb_qemu ./build/qemu-system-arm
-For target application:
-cgdb -d gdb-multiarch   -x ~/.cgdb/.gdbinit sdcard_polling.out
+`For qemu:`
+`cgdb  -d gdb-multiarch -x ~/.cgdb/gdb_qemu ./build/qemu-system-arm`
+`For target application:`
+`cgdb -d gdb-multiarch   -x ~/.cgdb/.gdbinit sdcard_polling.out`
 
 

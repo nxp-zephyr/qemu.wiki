@@ -1,19 +1,22 @@
 Welcome to the NXP QEMU wiki!
 
-This repo hosts the code demo in the ZDS2023 video can be found ther
+This repo hosts the code demo in the ZDS2023 video can be found here
+
 https://www.youtube.com/watch?v=AZAuwy_0IOk&list=PLbzoR-pLrL6qmJK02QP35go9hj1jawqxy&index=167
 
 * build for *arm core qemu
 
-` ./configure --target-list=arm-softmmu,arm-linux-user`
+`./configure --target-list=arm-softmmu,arm-linux-user`
 `make`
 
 * run it
+
 `./build/qemu-system-arm -nographic -machine rt595-m33,boot-base-addr=0x280000 -kernel /home/shared/temp/hello_world_rt595.out -s -S`
 `./build/qemu-system-arm -nographic -machine rt595-m33,boot-base-addr=0x18001000`
  `./build/qemu-system-arm -nographic -machine rt595-m33,boot-base-addr=0x18001000 -global rt-lpadc.dma_hw_trigger_nr=24 -kernel /home/shared/temp/zephyr.elf  -s -S`
 
 * run with SD support
+
 `qemu-img create -f raw sd1.img 256M`
 `qemu-img create -f raw sd1.img 256M`
 

@@ -41,9 +41,11 @@ https://www.youtube.com/watch?v=AZAuwy_0IOk&list=PLbzoR-pLrL6qmJK02QP35go9hj1jaw
 
 `python3 scripts/dbus_mu_service.py &`
 
-`For qemu:`
+For qemu:
 `cgdb  -d gdb-multiarch -x ~/.cgdb/gdb_qemu ./build/qemu-system-arm`
-`For target application:`
+
+For target application:
+
 `cgdb -d gdb-multiarch   -x ~/.cgdb/.gdbinit sdcard_polling.out`
 
 
